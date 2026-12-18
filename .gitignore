@@ -1,0 +1,37 @@
+# Native database exports: never published (DOC-11 section 11)
+04_Raw_Exports/**
+!04_Raw_Exports/
+!04_Raw_Exports/README.md
+!04_Raw_Exports/manifests/
+!04_Raw_Exports/manifests/**
+
+# Full texts and article PDFs
+*.pdf
+!02_Protocol/**/*.pdf
+!15_Audit/**/*.pdf
+
+# Native export formats
+*.ris
+*.nbib
+*.bib
+*.ciw
+
+# Independent reviewer matrices before freezing
+**/decisions_A/
+**/decisions_B/
+*_Revisor_A*
+*_Revisor_B*
+*_Reviewer_A*
+*_Reviewer_B*
+
+# Restricted AI logs and private notes
+12_AI_Governance/logs_restricted/
+**/notas_internas/
+**/private/
+
+# Temporary files
+~$*
+*.tmp
+.DS_Store
+Thumbs.db
+desktop.ini
